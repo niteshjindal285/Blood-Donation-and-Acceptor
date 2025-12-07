@@ -1,0 +1,17 @@
+.kk {
+  background: linear-gradient(to right, #f32170, #ff6b08,
+      #cf23cf, #eedd44);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color: transparent;
+}
+input::placeholder{
+   font-size: small;
+}
+input{
+  border-radius:100% !important;
+}
+.box{
+  height: 100px;
+  width: 100px;
+  background: red;
+}
